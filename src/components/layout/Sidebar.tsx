@@ -62,7 +62,7 @@ export default function Sidebar() {
     { href: `/projects/${projectId}/team`, label: 'Team', icon: Users },
     { href: `/projects/${projectId}/merges`, label: 'Deployment History', icon: GitMerge },
     { href: `/projects/${projectId}/codebases`, label: 'Contributions', icon: GitBranch },
-    { href: `/projects/${projectId}/database`, label: 'Database', icon: Database },
+    // { href: `/projects/${projectId}/database`, label: 'Database', icon: Database },
   ]
 
   // Database-specific sidebar items under `/projects/[projectId]/database/[databaseId]/...`

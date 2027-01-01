@@ -39,7 +39,7 @@ export default function Topbar({ title, breadcrumb }: TopbarProps) {
         { href: `/projects/${projectId}/team`, label: 'Team', icon: Users },
         { href: `/projects/${projectId}/merges`, label: 'Deployment History', icon: GitMerge },
         { href: `/projects/${projectId}/codebases`, label: 'Contributions', icon: GitBranch },
-        { href: `/projects/${projectId}/database`, label: 'Database', icon: Database },
+        // { href: `/projects/${projectId}/database`, label: 'Database', icon: Database },
         { href: `/projects/${projectId}/settings`, label: 'Settings', icon: Settings },
       ]
     : []
