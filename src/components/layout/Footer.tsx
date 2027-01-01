@@ -100,7 +100,7 @@ export default function Footer() {
         >
           {/* Instagram Link */}
           <a
-            href="https://instagram.com/seven.learn"
+            href="https://instagram.com/gaurav7.k"
             target="_blank"
             rel="noreferrer"
             style={{
